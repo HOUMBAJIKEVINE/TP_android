@@ -1,3 +1,4 @@
+
 package com.example.labible.ui.components
 
 import android.content.Intent
@@ -26,6 +27,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.labible.model.Verse
+import com.example.labible.ui.atoms.VerseBodyText
 import com.example.labible.ui.molecules.VerseReference
 import com.example.labible.ui.theme.LaBibleTheme
 import com.example.labible.ui.theme.SoftGold
@@ -70,11 +72,7 @@ fun VerseCard(
                 )
             }
 
-            Text(
-                text = verse.text,
-                style = MaterialTheme.typography.bodyLarge,
-                color = MaterialTheme.colorScheme.onSurface
-            )
+            VerseBodyText(text = verse.text)
 
             Row(
                 modifier = Modifier.fillMaxWidth(),

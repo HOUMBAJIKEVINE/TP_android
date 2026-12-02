@@ -1,3 +1,4 @@
+
 package com.example.labible.ui.molecules
 
 import androidx.compose.foundation.layout.Row
@@ -10,6 +11,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import com.example.labible.ui.atoms.VerseReferenceBadge
 import com.example.labible.ui.theme.LaBibleTheme
 
 @Composable
@@ -28,13 +30,9 @@ fun VerseReference(
             color = MaterialTheme.colorScheme.primary
         )
 
-        Spacer(modifier = Modifier.width(4.dp))
+        Spacer(modifier = Modifier.width(8.dp))
 
-        Text(
-            text = reference,
-            style = MaterialTheme.typography.labelLarge,
-            color = MaterialTheme.colorScheme.primary
-        )
+        VerseReferenceBadge(reference = reference)
     }
 }
 
