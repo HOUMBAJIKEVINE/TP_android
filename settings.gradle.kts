@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Bible"
+rootProject.name = "LaBible"
 include(":app")

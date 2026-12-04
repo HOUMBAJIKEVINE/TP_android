@@ -1,4 +1,4 @@
-package com.example.bible
+package com.example.labible
 
 import org.junit.Test
 

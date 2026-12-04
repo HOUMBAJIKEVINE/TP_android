@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.bible"
+    namespace = "com.example.labible"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.bible"
+        applicationId = "com.example.labible"
         minSdk = 24
         targetSdk = 37
         versionCode = 1

@@ -1,4 +1,4 @@
-package com.example.bible
+package com.example.labible
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -19,6 +19,6 @@ class ExampleInstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("com.example.bible", appContext.packageName)
+        assertEquals("com.example.labible", appContext.packageName)
     }
 }
