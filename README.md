@@ -1,78 +1,103 @@
-# Bible — Application Android de lecture biblique
+# LaBible – Application Android de lecture biblique
 
-## 1. Présentation du projet
+LaBible est une application mobile Android développée en Kotlin avec Jetpack Compose. Elle a pour objectif de proposer une interface simple, moderne et agréable permettant aux utilisateurs de consulter et de méditer des passages bibliques.
 
-**Bible** est une application mobile Android développée dans le cadre des travaux pratiques de Licence 3 en Génie Informatique à l'ISGG.
+## Fonctionnalités actuelles
 
-Le projet consiste à concevoir une interface de lecture biblique permettant d'afficher plusieurs versets de manière claire, structurée et réutilisable.
+- Affichage d'une liste de passages bibliques.
+- Présentation de chaque verset dans une carte dédiée.
+- Affichage de la référence biblique et de la traduction.
+- Interface claire avec un thème visuel premium.
+- Organisation des composants selon une approche modulaire.
 
-L'application met en pratique les principes de développement Android moderne avec **Kotlin**, **Jetpack Compose** et **Material 3**.
+## Technologies utilisées
 
-## 2. Objectifs du projet
+- **Kotlin** : langage de programmation.
+- **Jetpack Compose** : création de l'interface utilisateur.
+- **Material 3** : composants et système de design.
+- **Android Studio** : environnement de développement.
+- **Git et GitHub** : gestion de versions et collaboration.
 
-Les principaux objectifs sont de :
+## Identité visuelle
 
-- Concevoir une interface de lecture biblique simple et ergonomique.
-- Afficher une liste de plusieurs versets bibliques.
-- Organiser le code en composants réutilisables.
-- Appliquer le principe de conception atomique (*Atomic Design*).
-- Mettre en pratique la programmation déclarative avec Jetpack Compose.
-- Comprendre le principe de flux de données unidirectionnel (*Unidirectional Data Flow — UDF*).
-- Développer une application en équipe avec Git et GitHub.
+L'application utilise un thème clair composé notamment de :
 
-## 3. Fonctionnalités et éléments réalisés
+- Vert profond : couleur principale.
+- Ivoire : couleur de fond.
+- Blanc cassé : surface des cartes.
+- Or doux : couleur d'accentuation.
 
-Le projet est organisé autour de plusieurs éléments complémentaires :
+La typographie associe des polices élégantes pour les textes bibliques et des styles classiques pour les informations secondaires.
 
-- **Modèle de données :** représentation d'un verset à travers ses informations principales : livre, référence, texte et traduction.
-- **Ressources :** centralisation des textes et des informations bibliques dans les ressources Android.
-- **Composants atomiques (Atoms) :** création de petits composants d'interface réutilisables, comme l'affichage d'une référence, le texte d'un verset et une icône d'action.
-- **Composants moléculaires (Molecules) :** regroupement de plusieurs composants atomiques pour former des éléments d'interface plus complets.
-- **Carte de verset (VerseCard) :** assemblage des molécules pour présenter un verset dans un bloc cohérent.
-- **Écran de lecture (BibleReadingScreen) :** composition de l'interface principale et affichage de la liste des versets.
-
-Le contenu de démonstration comprend notamment Jérémie 7:7 et plusieurs autres versets bibliques.
-
-## 4. Technologies utilisées
-
-| Technologie | Utilisation |
-|---|---|
-| Kotlin | Langage de programmation |
-| Android Studio | Environnement de développement |
-| Jetpack Compose | Création de l'interface utilisateur |
-| Material 3 | Composants et système de design |
-| Git | Gestion des versions |
-| GitHub | Hébergement du dépôt et collaboration |
-
-## 5. Architecture et organisation du projet
-
-Le projet adopte une organisation modulaire inspirée de l'Atomic Design.
-
-### Organisation conceptuelle
+## Structure du projet
 
 ```text
-Bible
-│
-├── Model
-│   ├── Verse.kt
-│   └── VerseData.kt
-│
-├── Resources
-│   └── strings.xml
-│
-└── UI
-    ├── Atoms
-    │   ├── VerseReferenceBadge
-    │   ├── VerseBodyText
-    │   └── ActionIconAtom
-    │
-    ├── Molecules
-    │   ├── VerseHeaderMolecule
-    │   ├── VerseTextMolecule
-    │   └── VerseActionsRow
-    │
-    ├── Components
-    │   └── VerseCard
-    │
-    └── Screens
-        └── Bible
+app/
+└── src/
+    └── main/
+        ├── java/com/example/labible/
+        │   ├── model/
+        │   │   ├── Verse.kt
+        │   │   └── VerseData.kt
+        │   ├── ui/
+        │   │   ├── components/
+        │   │   │   └── VerseCard.kt
+        │   │   └── theme/
+        │   │       ├── Color.kt
+        │   │       ├── Theme.kt
+        │   │       └── Type.kt
+        │   ├── BibleReadingScreen.kt
+        │   └── MainActivity.kt
+        └── res/
+            └── values/
+                └── strings.xml
+```
+
+## Installation et exécution
+
+1. Cloner le dépôt :
+
+```bash
+git clone https://github.com/HOUMBAJIKEVINE/TP_android.git
+```
+
+2. Ouvrir le projet `TP_android` dans Android Studio.
+3. Attendre la synchronisation Gradle.
+4. Connecter un appareil Android ou démarrer un émulateur.
+5. Exécuter l'application avec le bouton **Run**.
+
+## Compilation
+
+Pour compiler l'application en ligne de commande :
+
+```bash
+./gradlew assembleDebug
+```
+
+Sous Windows, utiliser :
+
+```bash
+gradlew.bat assembleDebug
+```
+
+## Collaboration et gestion des versions
+
+Le projet est développé en équipe avec Git et GitHub.
+
+Les fonctionnalités sont développées sur des branches dédiées avant leur intégration dans la branche principale.
+
+Branche de développement de l'écran de lecture :
+
+```text
+feat/reading-screen
+```
+
+## État du projet
+
+**Version actuelle :** développement initial.
+
+Les fonctionnalités présentées correspondent à l'interface et aux composants actuellement développés. D'autres fonctionnalités pourront être ajoutées au fil des travaux pratiques.
+
+---
+
+Projet réalisé dans le cadre des travaux pratiques de développement Android.

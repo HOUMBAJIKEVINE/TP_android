@@ -1,3 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Bible</string>
+
+    <string name="translation_name">Louis Segond 1910</string>
+
+    <string name="verse_1_book">J&#x00E9;r&#x00E9;mie</string>
+    <string name="verse_1_reference">7:7</string>
+    <string name="verse_1_text">Je vous ferai habiter dans ce lieu, dans le pays que j\'ai donn&#x00E9; &#x00E0; vos p&#x00E8;res, d\'&#x00E9;ternit&#x00E9; en &#x00E9;ternit&#x00E9;.</string>
+
+    <string name="verse_2_book">Psaumes</string>
+    <string name="verse_2_reference">23:1</string>
+    <string name="verse_2_text">L\'&#x00C9;ternel est mon berger : je ne manquerai de rien.</string>
+
+    <string name="verse_3_book">Proverbes</string>
+    <string name="verse_3_reference">3:5</string>
+    <string name="verse_3_text">Confie-toi en l\'&#x00C9;ternel de tout ton c&#x0153;ur, et ne t\'appuie pas sur ta sagesse.</string>
+
+    <string name="verse_4_book">Jean</string>
+    <string name="verse_4_reference">3:16</string>
+    <string name="verse_4_text">Car Dieu a tant aim&#x00E9; le monde qu\'il a donn&#x00E9; son Fils unique, afin que quiconque croit en lui ne p&#x00E9;risse point, mais qu\'il ait la vie &#x00E9;ternelle.</string>
+
+    <string name="verse_5_book">Philippiens</string>
+    <string name="verse_5_reference">4:13</string>
+    <string name="verse_5_text">Je puis tout par celui qui me fortifie.</string>
 </resources>
