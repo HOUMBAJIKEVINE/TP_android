@@ -1,0 +1,374 @@
+{
+  "books": 73,
+  "chapters": 1334,
+  "verses": 35750,
+  "lsg_verses": 31170,
+  "glaire_verses": 4580,
+  "per_book": {
+    "GEN": {
+      "name": "Genèse",
+      "chapters": 50,
+      "verses": 1533
+    },
+    "EXO": {
+      "name": "Exode",
+      "chapters": 40,
+      "verses": 1213
+    },
+    "LEV": {
+      "name": "Lévitique",
+      "chapters": 27,
+      "verses": 859
+    },
+    "NUM": {
+      "name": "Nombres",
+      "chapters": 36,
+      "verses": 1288
+    },
+    "DEU": {
+      "name": "Deutéronome",
+      "chapters": 34,
+      "verses": 959
+    },
+    "JOS": {
+      "name": "Josué",
+      "chapters": 24,
+      "verses": 658
+    },
+    "JDG": {
+      "name": "Juges",
+      "chapters": 21,
+      "verses": 618
+    },
+    "RUT": {
+      "name": "Ruth",
+      "chapters": 4,
+      "verses": 85
+    },
+    "1SA": {
+      "name": "1 Samuel",
+      "chapters": 31,
+      "verses": 811
+    },
+    "2SA": {
+      "name": "2 Samuel",
+      "chapters": 24,
+      "verses": 695
+    },
+    "1KI": {
+      "name": "1 Rois",
+      "chapters": 22,
+      "verses": 817
+    },
+    "2KI": {
+      "name": "2 Rois",
+      "chapters": 25,
+      "verses": 719
+    },
+    "1CH": {
+      "name": "1 Chroniques",
+      "chapters": 29,
+      "verses": 942
+    },
+    "2CH": {
+      "name": "2 Chroniques",
+      "chapters": 36,
+      "verses": 822
+    },
+    "EZR": {
+      "name": "Esdras",
+      "chapters": 10,
+      "verses": 280
+    },
+    "NEH": {
+      "name": "Néhémie",
+      "chapters": 13,
+      "verses": 406
+    },
+    "TOB": {
+      "name": "Tobie",
+      "chapters": 14,
+      "verses": 298
+    },
+    "JDT": {
+      "name": "Judith",
+      "chapters": 16,
+      "verses": 346
+    },
+    "EST": {
+      "name": "Esther",
+      "chapters": 16,
+      "verses": 265
+    },
+    "JOB": {
+      "name": "Job",
+      "chapters": 42,
+      "verses": 1069
+    },
+    "PSA": {
+      "name": "Psaumes",
+      "chapters": 150,
+      "verses": 2527
+    },
+    "PRO": {
+      "name": "Proverbes",
+      "chapters": 31,
+      "verses": 915
+    },
+    "ECC": {
+      "name": "Ecclésiaste",
+      "chapters": 12,
+      "verses": 222
+    },
+    "SNG": {
+      "name": "Cantique des cantiques",
+      "chapters": 8,
+      "verses": 117
+    },
+    "WIS": {
+      "name": "Sagesse",
+      "chapters": 19,
+      "verses": 439
+    },
+    "SIR": {
+      "name": "Ecclésiastique",
+      "chapters": 51,
+      "verses": 1592
+    },
+    "ISA": {
+      "name": "Ésaïe",
+      "chapters": 66,
+      "verses": 1291
+    },
+    "JER": {
+      "name": "Jérémie",
+      "chapters": 52,
+      "verses": 1364
+    },
+    "LAM": {
+      "name": "Lamentations",
+      "chapters": 5,
+      "verses": 154
+    },
+    "BAR": {
+      "name": "Baruch",
+      "chapters": 6,
+      "verses": 213
+    },
+    "EZK": {
+      "name": "Ézéchiel",
+      "chapters": 48,
+      "verses": 1273
+    },
+    "DAN": {
+      "name": "Daniel",
+      "chapters": 14,
+      "verses": 464
+    },
+    "HOS": {
+      "name": "Osée",
+      "chapters": 14,
+      "verses": 197
+    },
+    "JOL": {
+      "name": "Joël",
+      "chapters": 3,
+      "verses": 73
+    },
+    "AMO": {
+      "name": "Amos",
+      "chapters": 9,
+      "verses": 146
+    },
+    "OBA": {
+      "name": "Abdias",
+      "chapters": 1,
+      "verses": 21
+    },
+    "JON": {
+      "name": "Jonas",
+      "chapters": 4,
+      "verses": 48
+    },
+    "MIC": {
+      "name": "Michée",
+      "chapters": 7,
+      "verses": 105
+    },
+    "NAM": {
+      "name": "Nahum",
+      "chapters": 3,
+      "verses": 47
+    },
+    "HAB": {
+      "name": "Habacuc",
+      "chapters": 3,
+      "verses": 56
+    },
+    "ZEP": {
+      "name": "Sophonie",
+      "chapters": 3,
+      "verses": 53
+    },
+    "HAG": {
+      "name": "Aggée",
+      "chapters": 2,
+      "verses": 38
+    },
+    "ZEC": {
+      "name": "Zacharie",
+      "chapters": 14,
+      "verses": 211
+    },
+    "MAL": {
+      "name": "Malachie",
+      "chapters": 4,
+      "verses": 55
+    },
+    "1MA": {
+      "name": "1 Machabées",
+      "chapters": 16,
+      "verses": 929
+    },
+    "2MA": {
+      "name": "2 Machabées",
+      "chapters": 15,
+      "verses": 558
+    },
+    "MAT": {
+      "name": "Matthieu",
+      "chapters": 28,
+      "verses": 1071
+    },
+    "MRK": {
+      "name": "Marc",
+      "chapters": 16,
+      "verses": 680
+    },
+    "LUK": {
+      "name": "Luc",
+      "chapters": 24,
+      "verses": 1151
+    },
+    "JHN": {
+      "name": "Jean",
+      "chapters": 21,
+      "verses": 879
+    },
+    "ACT": {
+      "name": "Actes",
+      "chapters": 28,
+      "verses": 1006
+    },
+    "ROM": {
+      "name": "Romains",
+      "chapters": 16,
+      "verses": 433
+    },
+    "1CO": {
+      "name": "1 Corinthiens",
+      "chapters": 16,
+      "verses": 437
+    },
+    "2CO": {
+      "name": "2 Corinthiens",
+      "chapters": 13,
+      "verses": 256
+    },
+    "GAL": {
+      "name": "Galates",
+      "chapters": 6,
+      "verses": 149
+    },
+    "EPH": {
+      "name": "Éphésiens",
+      "chapters": 6,
+      "verses": 155
+    },
+    "PHP": {
+      "name": "Philippiens",
+      "chapters": 4,
+      "verses": 104
+    },
+    "COL": {
+      "name": "Colossiens",
+      "chapters": 4,
+      "verses": 95
+    },
+    "1TH": {
+      "name": "1 Thessaloniciens",
+      "chapters": 5,
+      "verses": 89
+    },
+    "2TH": {
+      "name": "2 Thessaloniciens",
+      "chapters": 3,
+      "verses": 47
+    },
+    "1TI": {
+      "name": "1 Timothée",
+      "chapters": 6,
+      "verses": 113
+    },
+    "2TI": {
+      "name": "2 Timothée",
+      "chapters": 4,
+      "verses": 83
+    },
+    "TIT": {
+      "name": "Tite",
+      "chapters": 3,
+      "verses": 46
+    },
+    "PHM": {
+      "name": "Philémon",
+      "chapters": 1,
+      "verses": 25
+    },
+    "HEB": {
+      "name": "Hébreux",
+      "chapters": 13,
+      "verses": 303
+    },
+    "JAS": {
+      "name": "Jacques",
+      "chapters": 5,
+      "verses": 108
+    },
+    "1PE": {
+      "name": "1 Pierre",
+      "chapters": 5,
+      "verses": 105
+    },
+    "2PE": {
+      "name": "2 Pierre",
+      "chapters": 3,
+      "verses": 61
+    },
+    "1JN": {
+      "name": "1 Jean",
+      "chapters": 5,
+      "verses": 105
+    },
+    "2JN": {
+      "name": "2 Jean",
+      "chapters": 1,
+      "verses": 13
+    },
+    "3JN": {
+      "name": "3 Jean",
+      "chapters": 1,
+      "verses": 15
+    },
+    "JUD": {
+      "name": "Jude",
+      "chapters": 1,
+      "verses": 25
+    },
+    "REV": {
+      "name": "Apocalypse",
+      "chapters": 22,
+      "verses": 405
+    }
+  }
+}
