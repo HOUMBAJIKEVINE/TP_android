@@ -16,3 +16,7 @@ val DividerColor = Color(0xFFE8E2D7)
 
 val LightBackground = Ivory
 val LightSurface = WarmWhite
+
+val GoldDark = Color(0xFF8A6A2F)
+val ColorDarkSurfaceVariant = Color(0xFF1C4340)
+val ColorDarkOutline = Color(0xFF4A6A63)
