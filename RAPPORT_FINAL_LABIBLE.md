@@ -73,18 +73,36 @@ Notes de build :
 
 - Les déclarations de licence sont celles des sources ; aucune vérification juridique indépendante n’a été effectuée.
 - Le décompte exact de 35 816 versets annoncé par la page Glaire dépend du traitement des notes et numérotations alternatives ; Mission03 documente les réserves. Les données importées conservent le texte et les références d’origine sans ajout artificiel.
+- Les anomalies des Psaumes Glaire ne sont pas importées : les Psaumes affichés proviennent de LS1910.
 - Les libellés précis des suppléments d’Esther sont conservés sous forme d’identifiants stables ; leur description littéraire reste à affiner.
+- Avertissement de build non bloquant : `Unable to strip libandroidx.graphics.path.so` (librarie conservée telle quelle dans l’APK).
 
 ## 7. État Git
 
-À compléter après validation.
+- Branche de travail : `mission04/full-bible`, créée depuis `origin/main` (`afd45d1`).
+- Deux commits locaux :
+  - `d282890` — `feat: add offline Bible dataset and Room import pipeline`
+  - `5e16a41` — `feat: build complete LaBible reader UI and navigation`
+- Aucun push n’a été effectué.
+- Les modifications locales initiales du projet `TP_android` (`BibleReadingScreen.kt`, `VerseCard.kt`, `.idea/`) ont été sauvegardées avant toute modification dans :
+  `C:\Users\HP\Documents\LaBible_Mission02_Sources\Mission04_Backup_20261215`
+- Le dépôt d’origine reste sur `main` avec son état initial inchangé.
 
 ## 8. APK
 
-À compléter après compilation.
+Build exécuté :
+
+```text
+gradlew.bat assembleDebug --no-configuration-cache
+BUILD SUCCESSFUL in 17m 28s
+```
+
+- Chemin exact : `C:\Users\HP\AndroidStudioProjects\TP_android_mission04\app\build\outputs\apk\debug\app-debug.apk`
+- Taille : **14 536 334 octets**.
+- Vérification dans l’APK : `assets/bible/bible.tsv` et `assets/bible/counts.json` présents ; `bible.tsv` compressé à 7 026 088 octets.
 
 ## 9. Installation
 
 1. Copier l’APK sur un appareil Android 7.0 (API 24) ou supérieur.
 2. Autoriser l’installation depuis des sources inconnues.
-3. Installer l’APK. Aucune connexion Internet n’est nécessaire après installation ; la base est créée au premier lancement.
+3. Installer l’APK. Aucune connexion Internet n’est nécessaire après installation : la base Room est créée au premier lancement à partir de l’asset embarqué.
