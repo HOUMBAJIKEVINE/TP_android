@@ -1,5 +1,6 @@
 package com.example.labible
 
+import com.example.labible.data.seed.BibleTsvParser
 import com.example.labible.util.foldForSearch
 import com.example.labible.util.splitTsv
 import org.junit.Assert.assertEquals
@@ -127,5 +128,28 @@ class BibleDataIntegrityTest {
         assertEquals("jeremie", foldForSearch("Jérémie"))
         assertEquals("coeur", foldForSearch("cœur"))
         assertNotNull(verses.first { foldForSearch(it.text).contains("eternelle") })
+    }
+
+    @Test fun `GEN book row is mapped with code and numeric order`() {
+        val line = File("src/main/assets/bible/bible.tsv").useLines { lines ->
+            lines.first { it.startsWith("book\t") && it.split('\t')[2] == "GEN" }
+        }
+        val book = BibleTsvParser.book(splitTsv(line))
+        assertEquals("GEN", book.code)
+        assertEquals(1, book.orderIndex)
+        assertEquals("Genèse", book.name)
+        assertEquals("FRA_LSG_1910", book.translationId)
+        assertFalse(book.isDeuterocanonical)
+    }
+
+    @Test fun `all book rows parse without numeric conversion errors`() {
+        val parsed = File("src/main/assets/bible/bible.tsv").useLines { lines ->
+            lines.filter { it.startsWith("book\t") }.map { BibleTsvParser.book(splitTsv(it)) }.toList()
+        }
+        assertEquals(73, parsed.size)
+        assertEquals((1..73).toList(), parsed.map { it.orderIndex }.sorted())
+        assertEquals("GEN", parsed.first().code)
+        assertEquals("REV", parsed.last().code)
+        assertEquals(7, parsed.count { it.isDeuterocanonical })
     }
 }

@@ -52,7 +52,7 @@ BUILD SUCCESSFUL in 4m 8s
 
 Résultats :
 
-- `BibleDataIntegrityTest` : **9 tests, 0 échec, 0 erreur**.
+- `BibleDataIntegrityTest` : **11 tests, 0 échec, 0 erreur** (dont 2 tests dédiés au mapping de `GEN` et à la conversion de toutes les lignes `book`).
 - `ExampleUnitTest` : 1 test, 0 échec.
 - Contrastés : 73 livres, 46 AT / 27 NT, 7 deutérocanoniques, séparation des traductions, 31 170 versets LS1910, 4 580 versets Glaire, suppléments Esther/Daniel, passages Genèse 1 / Psaumes 23 / Jean 3, livres deutérocanoniques, unicité des références, absence de doublons, repli de recherche sans accents.
 
@@ -94,7 +94,7 @@ Build exécuté :
 
 ```text
 gradlew.bat assembleDebug --no-configuration-cache
-BUILD SUCCESSFUL in 17m 28s
+BUILD SUCCESSFUL in 4m 35s (rebuild final après correction du mapping GEN)
 ```
 
 - Chemin exact : `C:\Users\HP\AndroidStudioProjects\TP_android_mission04\app\build\outputs\apk\debug\app-debug.apk`

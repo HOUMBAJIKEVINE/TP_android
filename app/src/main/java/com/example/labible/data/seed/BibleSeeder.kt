@@ -1,14 +1,13 @@
 package com.example.labible.data.seed
 
 import android.content.Context
-import com.example.labible.data.db.BookEntity
 import com.example.labible.data.db.BibleDao
+import com.example.labible.data.db.BookEntity
 import com.example.labible.data.db.ChapterEntity
 import com.example.labible.data.db.MetadataEntity
 import com.example.labible.data.db.SupplementEntity
 import com.example.labible.data.db.TranslationEntity
 import com.example.labible.data.db.VerseEntity
-import com.example.labible.util.foldForSearch
 import com.example.labible.util.splitTsv
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -36,31 +35,17 @@ class BibleSeeder(private val context: Context, private val dao: BibleDao) {
                     if (line.isEmpty()) return@forEach
                     val f = splitTsv(line)
                     when (f.firstOrNull()) {
-                        "translation" -> translations.add(
-                            TranslationEntity(f[1], f[2], f[3], f[4], f[5], f[6])
-                        )
-                        "book" -> books.add(
-                            BookEntity(f[1], f[2].toInt(), f[3], f[4], f[5], f[6], f[7] == "1", f[8] == "1")
-                        )
-                        "chapter" -> chapters.add(
-                            ChapterEntity(
-                                f[1].toInt(), f[2], f[3].toInt(), f[4], f[5] == "1",
-                                f[6].ifEmpty { null }, f[7].toInt(), f[8]
-                            )
-                        )
-                        "verse" -> verses.add(
-                            VerseEntity(
-                                f[1].toInt(), f[2].toInt(), f[3], f[4].toInt(), f[5].toInt(),
-                                f[6], f[7], foldForSearch(f[7]), f[8], f[9],
-                                f[10].ifEmpty { null }, f[11].ifEmpty { null }
-                            )
-                        )
-                        "supplement" -> supplements.add(
-                            SupplementEntity(f[1], f[2], f[3].toInt(), f[4])
-                        )
-                        "meta" -> when (f[1]) {
-                            "canon_books" -> metaBooks = f[2].toInt()
-                            "verses" -> metaVerses = f[2].toInt()
+                        "translation" -> translations.add(BibleTsvParser.translation(f))
+                        "book" -> books.add(BibleTsvParser.book(f))
+                        "chapter" -> chapters.add(BibleTsvParser.chapter(f))
+                        "verse" -> verses.add(BibleTsvParser.verse(f))
+                        "supplement" -> supplements.add(BibleTsvParser.supplement(f))
+                        "meta" -> {
+                            val (key, value) = BibleTsvParser.meta(f)
+                            when (key) {
+                                "canon_books" -> metaBooks = value.toInt()
+                                "verses" -> metaVerses = value.toInt()
+                            }
                         }
                     }
                 }
